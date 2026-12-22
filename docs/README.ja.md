@@ -1,4 +1,6 @@
+# システム構成図
 
+```mermaid
 flowchart TB
     User["Browser / API Client"]
     DNS["DuckDNS — Domain to EC2 IP"]
@@ -32,3 +34,4 @@ flowchart TB
     class User,DNS frontend
     class Nginx,Flask api
     class DB,Volume database
+```
