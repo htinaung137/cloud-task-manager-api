@@ -4,7 +4,7 @@ A cloud-hosted REST API built with Python Flask and PostgreSQL, containerized wi
 
 ## Project Overview
 
-This is a personal learning project built by following guided Flask, PostgreSQL, Docker and AWS lessons, with Codex assistance. It demonstrates the development and deployment process, including deployment troubleshooting. The initial API implementation is lesson-based; the subsequent review fixes and tests were also AI-assisted.
+This is a personal learning project built by following guided Flask, PostgreSQL, Docker and AWS lessons. It demonstrates the development and deployment process, including deployment troubleshooting. The initial API implementation is lesson-based; subsequent maintenance added error handling and automated tests.
 
 ## Technologies
 
@@ -111,7 +111,7 @@ Japanese
 
 ## プロジェクト概要
 
-Python（Flask）とPostgreSQLを使用したタスク管理REST APIを開発し、Docker Composeでコンテナ化してAWS EC2上にデプロイした個人学習プロジェクトです。教材に沿って実装し、Codex の補助も利用しました。その後の修正・テスト追加も AI の補助を受けています。
+Python（Flask）とPostgreSQLを使用したタスク管理REST APIを開発し、Docker Composeでコンテナ化してAWS EC2上にデプロイした個人学習プロジェクトです。教材に沿って実装し、その後はエラー処理の改善と自動テストの追加を行いました。
 
 Nginxによるリバースプロキシ、DuckDNSによる名前解決、CertbotによるHTTPS通信を構成しました。
 
